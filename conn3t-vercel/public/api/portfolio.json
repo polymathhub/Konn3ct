@@ -1,0 +1,5 @@
+[
+  { "symbol": "BTC", "amount": 0.82, "value": 56500 },
+  { "symbol": "ETH", "amount": 5.1, "value": 18400 },
+  { "symbol": "SOL", "amount": 50, "value": 3200 }
+]
